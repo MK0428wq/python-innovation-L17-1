@@ -3,7 +3,7 @@ import pyxel
 # 画面サイズ
 W = 160
 H = 120
-
+#i
 # 左のパドル
 pad1_x = 5
 pad1_y = 50
